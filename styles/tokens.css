@@ -1,0 +1,44 @@
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: oklch(0.14 0.010 250);
+  --color-surface: oklch(0.18 0.010 250);
+  --color-surface-hover: oklch(0.23 0.012 250);
+  --color-surface-active: oklch(0.28 0.016 250);
+  --color-border: oklch(0.26 0.012 250);
+  --color-border-strong: oklch(0.38 0.018 250);
+  --color-midnight-line: oklch(0.62 0.060 250);
+  --color-text: oklch(0.92 0.008 250);
+  --color-text-muted: oklch(0.66 0.012 250);
+  --color-cell-empty: oklch(0.20 0.010 250);
+  --color-focus-ring: oklch(0.76 0.140 240);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: oklch(0.97 0.004 250);
+  --color-surface: oklch(0.99 0.002 250);
+  --color-surface-hover: oklch(0.94 0.006 250);
+  --color-surface-active: oklch(0.88 0.012 250);
+  --color-border: oklch(0.86 0.008 250);
+  --color-border-strong: oklch(0.72 0.014 250);
+  --color-midnight-line: oklch(0.48 0.070 250);
+  --color-text: oklch(0.18 0.010 250);
+  --color-text-muted: oklch(0.46 0.012 250);
+  --color-cell-empty: oklch(0.93 0.006 250);
+  --color-focus-ring: oklch(0.52 0.160 245);
+}
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --time-axis-width: 56px;
+  --hour-block-height: 36px;
+  --header-row-height: 36px;
+}
